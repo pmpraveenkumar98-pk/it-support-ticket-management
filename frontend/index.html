@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Support Ticket Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>IT Support Ticket Portal</h1>
+
+        <form id="ticketForm">
+
+            <input type="text" id="employee_name"
+                   placeholder="Employee Name" required>
+
+            <input type="text" id="employee_id"
+                   placeholder="Employee ID" required>
+
+            <input type="email" id="email"
+                   placeholder="Email" required>
+
+            <input type="text" id="phone"
+                   placeholder="Phone Number" required>
+
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Hardware">Hardware</option>
+                <option value="Software">Software</option>
+                <option value="Network">Network</option>
+                <option value="Access">Access</option>
+            </select>
+
+            <input type="text" id="department"
+                   placeholder="Department" required>
+
+            <select id="priority" required>
+                <option value="">Select Priority</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+                <option value="Critical">Critical</option>
+            </select>
+
+            <input type="text" id="title"
+                   placeholder="Ticket Title" required>
+
+            <textarea id="description"
+                      placeholder="Describe your issue"
+                      required></textarea>
+
+            <button type="submit">Submit Ticket</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
